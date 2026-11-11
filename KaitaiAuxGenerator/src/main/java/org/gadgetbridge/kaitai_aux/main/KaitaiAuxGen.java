@@ -1,6 +1,5 @@
 package org.gadgetbridge.kaitai_aux.main;
 
-import org.gadgetbridge.kaitai_aux.dji.DumlCmdRoutingGenerator;
 
 import java.io.IOException;
 import java.nio.file.DirectoryStream;
@@ -16,8 +15,7 @@ import java.util.List;
  */
 public final class KaitaiAuxGen {
     private static final List<AuxGenerator> GENERATORS = List.of(
-            new DumlCmdRoutingGenerator()
-    );
+        );
 
     private KaitaiAuxGen() {
     }
